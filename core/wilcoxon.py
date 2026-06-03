@@ -162,7 +162,7 @@ def teste_wilcoxon(x, y, alpha=0.05, alternativa="bicaudal"):
         else:
             rejeitar_H0 = W_stat <= W_critico
 
-        # p-valor aproximado via Normal mesmo para n pequeno (informativo)
+        # p-valor aproximado via Normal mesmo para n pequeno 
         media_W  = n * (n + 1) / 4
         desvio_W = math.sqrt(n * (n + 1) * (2 * n + 1) / 24)
         Z        = (W_stat - media_W) / desvio_W
